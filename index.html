@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <style>
+        body{
+            /* background-image: url(https://i.pinimg.com/736x/8c/43/64/8c43645fe8d0ac164a6925448be32858.jpg); */
+           background-repeat: no-repeat;
+           background-size: cover;
+           background-position: center;
+           background-color: rgb(116, 119, 116);
+        }
+        .card{
+            background-color: rgb(244, 243, 246);
+            width:300px;
+            height: 250px;
+            text-align: center;
+            padding-top: 20px;
+            border-radius: 20px;
+            margin: 20px auto;
+            margin-top: 200px;
+           }
+           .a{
+            background-color: rgb(3, 252, 94);
+           }
+          .b{
+            background-color:yellow;
+          }
+          .c{
+            background-color: rgb(249, 141, 82);
+          }
+          .d{
+            background-color: rgb(186, 242, 4);
+          }
+          #output{
+            color: rgb(188, 18, 18);
+          }
+          .e{
+            color:rgb(144, 6, 6);
+          }
+    </style>
+</head>
+<body>
+<div class="card">
+<h2 class="e">Simple Calculator</h2>   
+
+<input type="number" id="num1" placeholder="Enter num 1"><br><br>
+<input type="number" id="num2" placeholder="Enter num 2"><br><br>
+<button onclick="Add()" class="a">Add</button>
+<button onclick="Sub()" class="b">Sub</button>
+<button onclick="Mul()"  class="c">Mul</button>
+<button onclick="Div()" class="d">Div</button>
+<h3 id="output"></h3>
+
+</div>
+
+<script>
+    function Add() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        let result = a + b;
+        document.getElementById("output").innerHTML = "Result: " + result;
+        }
+    function Sub() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+       let result = a - b;
+       document.getElementById("output").innerHTML = "Result: " + result;
+    }
+    function Mul() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        let result = a * b;
+        document.getElementById("output").innerHTML = "Result: " + result;
+        }
+        function Div() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        let result = a / b;
+        document.getElementById("output").innerHTML = "Result: " + result;
+        
+        
+        }
+</script>
+</body>
+</html>
